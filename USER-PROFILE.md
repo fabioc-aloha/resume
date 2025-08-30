@@ -12,6 +12,7 @@
 **Location**: Charlotte, NC
 **Job Title**: Director of Advanced Analytics & Data Science
 **Company**: Microsoft
+**Microsoft Employee ID**: 95209
 **Student**: Doctoral Candidate
 **University**: Touro University Worldwide (TUW)
 **Technical Background**: AI Research Scientist, Data Science, Business Intelligence, Enterprise Analytics
