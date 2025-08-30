@@ -1,0 +1,52 @@
+First Name,Last Name,Billing Country,Postal Code,Transaction Made At,Payment Method Type,Invoice Number,Description,Tax Amount,Sub Total,Total Amount,Currency Code
+Fabio,Correa,us,28278,"8/18/24, 6:16 PM",CreditCard,9839951366,Premium Business Subscription renewal (Monthly),1.27,17.50,18.77,USD
+Fabio,Correa,us,28278,"7/18/24, 6:17 PM",CreditCard,9758794176,Premium Business Subscription renewal (Monthly),1.27,17.50,18.77,USD
+Fabio,Correa,us,28278,"6/18/24, 6:17 PM",CreditCard,9671215356,Premium Business Subscription (Monthly),1.27,17.50,18.77,USD
+Fabio,Correa,us,28278,"9/2/23, 5:06 PM",CreditCard,8651386626,Premium Business Subscription renewal (Monthly),5.07,69.99,75.06,USD
+Fabio,Correa,us,28278,"8/2/23, 5:06 PM",CreditCard,8548249856,Premium Business Subscription renewal (Monthly),1.27,17.50,18.77,USD
+Fabio,Correa,us,28278,"7/2/23, 5:06 PM",CreditCard,8451358716,Premium Business Subscription renewal (Monthly),1.27,17.50,18.77,USD
+Fabio,Correa,us,28278,"6/2/23, 5:06 PM",CreditCard,8357085356,Premium Business Subscription renewal (Monthly),1.27,17.50,18.77,USD
+Fabio,Correa,us,28278,"5/2/23, 5:06 PM",CreditCard,8249989336,Premium Business Subscription renewal (Monthly),1.27,17.50,18.77,USD
+Fabio,Correa,us,28278,"4/2/23, 5:06 PM",CreditCard,8139628256,Premium Business Subscription renewal (Monthly),1.27,17.50,18.77,USD
+Fabio,Correa,us,28278,"3/2/23, 5:06 PM",CreditCard,8016853416,Premium Business Subscription renewal (Monthly),1.27,17.50,18.77,USD
+Fabio,Correa,us,28278,"2/2/23, 5:06 PM",CreditCard,7911901226,Premium Business Subscription renewal (Monthly),1.27,17.50,18.77,USD
+Fabio,Correa,us,28278,"1/2/23, 5:06 PM",CreditCard,7798157776,Premium Business Subscription renewal (Monthly),1.27,17.50,18.77,USD
+Fabio,Correa,us,28278,"12/2/22, 5:06 PM",CreditCard,7697152076,Premium Business Subscription renewal (Monthly),1.27,17.50,18.77,USD
+Fabio,Correa,us,28278,"11/2/22, 5:06 PM",CreditCard,7592846546,Premium Business Subscription renewal (Monthly),1.27,17.50,18.77,USD
+Fabio,Correa,us,28278,"10/2/22, 5:06 PM",CreditCard,7485429506,Premium Business Subscription renewal (Monthly),1.27,17.50,18.77,USD
+Fabio,Correa,us,28278,"9/2/22, 5:08 PM",CreditCard,7384222696,Premium Business Subscription (Monthly),1.27,17.50,18.77,USD
+Fabio,Correa,us,98012,"7/20/21, 5:08 PM",Paypal,5901030946,Premium Business Subscription renewal (Monthly),6.3,59.99,66.29,USD
+Fabio,Correa,us,98012,"6/20/21, 5:08 PM",Paypal,5798303346,Premium Business Subscription renewal (Monthly),6.3,59.99,66.29,USD
+Fabio,Correa,us,98012,"5/20/21, 5:08 PM",Paypal,5693781576,Premium Business Subscription renewal (Monthly),1.58,15.00,16.58,USD
+Fabio,Correa,us,98012,"4/20/21, 5:08 PM",Paypal,5587571466,Premium Business Subscription renewal (Monthly),1.58,15.00,16.58,USD
+Fabio,Correa,us,98012,"3/20/21, 5:08 PM",Paypal,5496614736,Premium Business Subscription renewal (Monthly),1.58,15.00,16.58,USD
+Fabio,Correa,us,98012,"2/20/21, 5:08 PM",Paypal,5401668546,Premium Business Subscription renewal (Monthly),1.58,15.00,16.58,USD
+Fabio,Correa,us,98012,"1/20/21, 5:09 PM",Paypal,5307428626,Premium Business Subscription renewal (Monthly),1.58,15.00,16.58,USD
+Fabio,Correa,us,98012,"12/20/20, 5:08 PM",Paypal,5225531616,Premium Business Subscription renewal (Monthly),1.58,15.00,16.58,USD
+Fabio,Correa,us,98012,"11/20/20, 5:08 PM",Paypal,5146267346,Premium Business Subscription renewal (Monthly),1.58,15.00,16.58,USD
+Fabio,Correa,us,98012,"10/20/20, 5:08 PM",Paypal,5061270986,Premium Business Subscription renewal (Monthly),1.58,15.00,16.58,USD
+Fabio,Correa,us,98012,"9/20/20, 5:08 PM",Paypal,4973423776,Premium Business Subscription renewal (Monthly),1.58,15.00,16.58,USD
+Fabio,Correa,us,98012,"8/20/20, 5:08 PM",Paypal,4893454746,Premium Business Subscription renewal (Monthly),1.58,15.00,16.58,USD
+Fabio,Correa,us,98012,"7/20/20, 5:08 PM",Paypal,4810694906,Premium Business Subscription renewal (Monthly),1.58,15.00,16.58,USD
+Fabio,Correa,us,98012,"6/20/20, 5:09 PM",Paypal,4735237056,Premium Business Subscription (Monthly),1.58,15.00,16.58,USD
+Fabio,Correa,us,98012,"6/1/20, 2:12 PM",Paypal,4680407856,Refund for order 4618396626 : Premium Business Subscription, -6.3, -59.99, -66.29,USD
+Fabio,Correa,us,98012,"5/10/20, 2:28 AM",Paypal,4618396626,Premium Business Subscription renewal (Monthly),6.3,59.99,66.29,USD
+Fabio,Correa,us,98012,"4/10/20, 2:28 AM",Paypal,4532178686,Premium Business Subscription renewal (Monthly),6.3,59.99,66.29,USD
+Fabio,Correa,us,98012,"3/10/20, 2:28 AM",Paypal,4465033316,Premium Business Subscription renewal (Monthly),6.3,59.99,66.29,USD
+Fabio,Correa,us,98012,"2/10/20, 2:28 AM",Paypal,4396583226,Premium Business Subscription renewal (Monthly),6.3,59.99,66.29,USD
+Fabio,Correa,us,98012,"1/10/20, 2:28 AM",Paypal,4329711426,Premium Business Subscription renewal (Monthly),6.3,59.99,66.29,USD
+Fabio,Correa,us,98012,"12/10/19, 2:28 AM",Paypal,4268211566,Premium Business Subscription renewal (Monthly),6.3,59.99,66.29,USD
+Fabio,Correa,us,98012,"11/10/19, 2:28 AM",Paypal,4201212326,Premium Business Subscription renewal (Monthly),6.3,59.99,66.29,USD
+Fabio,Correa,us,98012,"10/10/19, 2:28 AM",Paypal,4136312876,Premium Business Subscription renewal (Monthly),6.3,59.99,66.29,USD
+Fabio,Correa,us,98012,"9/10/19, 2:28 AM",Paypal,4069282716,Premium Business Subscription renewal (Monthly),1.58,15.00,16.58,USD
+Fabio,Correa,us,98012,"8/10/19, 2:28 AM",Paypal,3999006066,Premium Business Subscription renewal (Monthly),1.58,15.00,16.58,USD
+Fabio,Correa,us,98012,"7/10/19, 2:28 AM",Paypal,3927764516,Premium Business Subscription renewal (Monthly),1.58,15.00,16.58,USD
+Fabio,Correa,us,98012,"6/10/19, 2:28 AM",Paypal,3863147726,Premium Business Subscription renewal (Monthly),1.58,15.00,16.58,USD
+Fabio,Correa,us,98012,"5/10/19, 2:28 AM",Paypal,3801756006,Premium Business Subscription renewal (Monthly),1.58,15.00,16.58,USD
+Fabio,Correa,us,98012,"4/10/19, 2:28 AM",Paypal,3736860836,Premium Business Subscription renewal (Monthly),1.58,15.00,16.58,USD
+Fabio,Correa,us,98012,"3/10/19, 2:28 AM",Paypal,3669142156,Premium Business Subscription renewal (Monthly),1.56,15.00,16.56,USD
+Fabio,Correa,us,98012,"2/10/19, 2:28 AM",Paypal,3606981596,Premium Business Subscription renewal (Monthly),1.56,15.00,16.56,USD
+Fabio,Correa,us,98012,"1/10/19, 2:28 AM",Paypal,3543078456,Premium Business Subscription renewal (Monthly),1.56,15.00,16.56,USD
+Fabio,Correa,us,98012,"12/10/18, 2:28 AM",Paypal,3489797196,Premium Business Subscription renewal (Monthly),1.56,15.00,16.56,USD
+Fabio,Correa,us,98012,"11/10/18, 2:28 AM",Paypal,3431159686,Premium Business Subscription renewal (Monthly),1.56,15.00,16.56,USD
+Fabio,Correa,us,98012,"10/10/18, 2:30 AM",Paypal,3374273566,Premium Business Subscription (Monthly),1.56,15.00,16.56,USD

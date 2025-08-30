@@ -1,0 +1,4 @@
+First name,Middle name,Last name,Verification type,Organization name,Email address,Country,State,City,Year of birth,Issuing authority,Document type,Verification service provider,Verified date,Expiry date
+FABIO,N/A,CORREA,ID verification,N/A,N/A,US,N/A,CHARLOTTE,0,United States,DRIVERS_LICENSE,Clear,2025-04-21,N/A
+N/A,N/A,N/A,Education Verification,Northwest University,fabio.correa21@northwestu.edu,N/A,N/A,N/A,N/A,N/A,N/A,N/A,2024-05-09,2025-05-09
+N/A,N/A,N/A,Work Verification,Microsoft,fabioc@microsoft.com,N/A,N/A,N/A,N/A,N/A,N/A,N/A,2023-04-12,2024-04-11
