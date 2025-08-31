@@ -10,6 +10,8 @@
 
 **Name**: Fabio Correa
 **Location**: Charlotte, NC
+**Email**: fabio@correax.com (Primary), fabioc@microsoft.com (Microsoft)
+**Phone**: +1 (910) 930-2254
 **Job Title**: Director of Advanced Analytics & Data Science
 **Company**: Microsoft
 **Microsoft Employee ID**: 95209
