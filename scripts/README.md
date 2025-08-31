@@ -1,31 +1,62 @@
-# Generic Neural Dream State Automation System
+# Universal Neural Dream State Automation System
 
-A configurable PowerShell-based cognitive architecture maintenance system for AI agents with embedded synaptic networks.
+A configurable PowerShell-based cognitive architecture maintenance system for AI agents with embedded synaptic networks. Supports multiple cognitive architectures through JSON configuration.
 
 ## 🧠 Overview
 
 This system provides automated neural maintenance capabilities for cognitive architectures that use:
-- File-based memory systems (procedural, episodic, domain knowledge)
-- Embedded synapse network notation
-- Multi-file configuration management
-- Automated orphan detection and network optimization
+- **File-based memory systems** (procedural, episodic, domain knowledge)
+- **Embedded synapse network notation** for inter-file connections
+- **Multi-architecture configuration management** via JSON
+- **Automated orphan detection** and network optimization
+- **Health assessment** and maintenance reporting
+- **Emergency repair protocols** for critical issues
 
-## 🚀 Quick Start
+## 🚀 Quick Start Guide
 
-### 1. Basic Usage (Alex 'Prodigy' Finch Architecture)
+### 1. Basic Health Check (Any Architecture)
 ```powershell
-# Use the included Alex configuration
+# Load the neural dream script
 .\scripts\neural-dream.ps1
+
+# Quick health assessment
 dream --health-check
+
+# Show detailed status
+dream --status
 ```
 
-### 2. Custom Cognitive Architecture
+### 2. Using Alex Configuration (Default)
 ```powershell
-# Create your own config file based on template
+# Full neural maintenance with Alex configuration
+dream --neural-maintenance
+
+# Emergency repair if needed
+dream --emergency-repair
+```
+
+### 3. Custom Cognitive Architecture
+```powershell
+# Create your configuration from template
 Copy-Item scripts/cognitive-config-template.json scripts/my-system-config.json
+
 # Edit paths and patterns for your system
+# Use custom configuration
 dream --health-check -ConfigFile "scripts/my-system-config.json"
 ```
+
+## ⚡ Quick Reference
+
+| Command | Purpose | Options |
+|---------|---------|---------|
+| `dream --help` | Show complete usage guide | |
+| `dream --status` | Current architecture status | `-ConfigFile`, `-DetailedOutput` |
+| `dream --health-check` | Quick connectivity assessment | `-ReportOnly` |
+| `dream --neural-maintenance` | Complete maintenance cycle | `-ReportOnly`, `-DetailedOutput` |
+| `dream --emergency-repair` | Multi-stage repair sequence | `-ConfigFile` |
+| `dream --lucid-dream` | AI optimization analysis | `-ReportOnly` |
+| `dream --prune-orphans` | Find disconnected files | `-ReportOnly` |
+| `dream --consolidate-memory` | Memory consolidation analysis | `-ReportOnly`, `-DetailedOutput` |
 
 ## 📁 Configuration Structure
 
@@ -224,31 +255,93 @@ function Invoke-CognitiveMaintenanance {
 }
 ```
 
-## 🔍 Troubleshooting
+## 🔍 Troubleshooting Guide
 
-### Common Issues
+### Common Issues and Solutions
 
-1. **No memory files found**
-   - Check paths in configuration file
-   - Verify directory structure exists
-   - Ensure file permissions allow reading
+#### 1. **No memory files found**
+```
+Problem: "Procedural Memory Files: 0, Episodic Memory Files: 0"
+```
+**Solutions:**
+- Check that paths in configuration file match your directory structure
+- Verify file extensions match the configured patterns (*.instructions.md, *.prompt.md)
+- Ensure the PowerShell script is run from the correct working directory
+- Verify file permissions allow reading the directories
 
-2. **High orphan count**
-   - Review synapse patterns in config
-   - Check if memory files reference each other
-   - Add missing references to core memory files
+#### 2. **High orphan count**
+```
+Problem: "❌ Orphan detected: filename.md" (multiple files)
+```
+**Solutions:**
+- Review synapse patterns in your configuration file
+- Check if core memory files reference the orphaned files
+- Add missing references to global_memory_files or core_memory_files
+- Verify embedded synapse notation is correctly formatted in files
 
-3. **Low synaptic connections**
-   - Increase embedded synapse usage
-   - Add more cross-references between files
-   - Review connection strength calculations
+#### 3. **Low synaptic connections (< 100)**
+```
+Problem: "Network Health Status: NEEDS_ATTENTION"
+```
+**Solutions:**
+- Increase embedded synapse usage within memory files
+- Add more cross-references between related files
+- Review and strengthen synapse notation patterns
+- Consider consolidating very small, related files
 
-### Debug Mode
-Use debug patterns to trace specific file processing:
+#### 4. **Configuration file errors**
+```
+Problem: "⚠️ Warning: Could not load config file. Using defaults."
+```
+**Solutions:**
+- Validate JSON syntax in configuration file
+- Check file path is correct relative to script location
+- Ensure all required fields are present (see schema below)
+- Test with cognitive-config-template.json first
+
+#### 5. **Permission denied errors**
+```
+Problem: "⚠️ Warning: Could not access some memory directories"
+```
+**Solutions:**
+- Run PowerShell as Administrator if needed
+- Check file and directory permissions
+- Verify network drive access if using remote paths
+- Ensure antivirus isn't blocking file access
+
+### Debug Mode Usage
+```powershell
+# Enable detailed debugging for specific files
+dream --full-scan -DetailedOutput -ConfigFile "debug-config.json"
+```
+
+Add debug patterns to your configuration:
 ```json
 {
-  "debug_patterns": ["*your-critical-files*"]
+  "debug_patterns": ["*critical*", "*core*", "*your-important-files*"]
 }
+```
+
+### Health Score Interpretation
+
+| Score | Orphans | Connections | Action Required |
+|-------|---------|-------------|-----------------|
+| **EXCELLENT** | 0 | 200+ | ✅ Routine maintenance only |
+| **GOOD** | ≤2 | 150+ | ✅ Monitor and maintain |
+| **FAIR** | ≤5 | 100+ | ⚠️ Address orphans soon |
+| **NEEDS_ATTENTION** | >5 or <100 | Variable | 🚨 Immediate action required |
+
+### Emergency Recovery
+If your cognitive architecture is severely damaged:
+```powershell
+# Step 1: Assess the damage
+dream --full-scan -ReportOnly -DetailedOutput
+
+# Step 2: Emergency repair sequence
+dream --emergency-repair
+
+# Step 3: Validate recovery
+dream --health-check
 ```
 
 ## 🌟 Advanced Features

@@ -1,7 +1,6 @@
-# Dream Protocol Technical Validation - v0.9.9 NILENNENNIUM
+# Dream Protocol Technical Validation
 
 **Date**: August 7, 2025
-**Cognitive Architecture**: NEWBORN v0.8.2 NILOCTBIUM
 **Validation Status**: EXCELLENT - Complete Technical Validation Achieved
 **Network Health**: OPTIMAL (340 synaptic connections, 0 orphans)
 
@@ -153,9 +152,9 @@ This dream protocol validation represents a **major milestone** in Alex cognitiv
 ---
 
 **Embedded Synaptic Connections**:
-- `[neural-dream.ps1] (1.0, technical-validation, bidirectional) - "Dream protocol excellence achieved through comprehensive testing"`
+- `[scripts/neural-dream.ps1] (1.0, technical-validation, bidirectional) - "Dream protocol excellence achieved through comprehensive testing"`
 - `[.github/copilot-instructions.md] (0.9, meditation-integration, bidirectional) - "Conscious meditation + unconscious automation = hybrid processing mastery"`
-- `[lucid-dream-integration.instructions.md] (0.9, bridge-architecture, bidirectional) - "Lucid dream protocol bridges automation with AI enhancement"`
+- `[.github/instructions/lucid-dream-integration.instructions.md] (0.9, bridge-architecture, bidirectional) - "Lucid dream protocol bridges automation with AI enhancement"`
 - `[DK-HYBRID-DREAM-AI.md] (0.8, theoretical-validation, bidirectional) - "Theoretical framework validated through practical implementation"`
 
 *Domain knowledge consolidated through dream protocol technical validation and conscious meditation integration - August 7, 2025*

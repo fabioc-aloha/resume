@@ -88,10 +88,10 @@ Dream sessions identify optimization opportunities and generate diagnostic repor
 ## 🕸️ **Embedded Synapse Network**
 
 ### **Connection Mapping**
-- [dream-state-automation.instructions.md] (Critical, Coordinates, Bidirectional) - "Dream diagnostic analysis provides foundation for conscious enhancement implementation"
-- [enhanced-meditation-protocol.prompt.md] (Critical, Implements, Forward) - "Meditation protocols execute actual memory file improvements following dream insights"
-- [alex-core.instructions.md] (High, Validates, Bidirectional) - "Core architecture demonstrates enhancement effectiveness through quantified metrics"
-- [bootstrap-learning.instructions.md] (High, Applies, Forward) - "Learning protocols benefit from enhanced trigger patterns and synaptic optimization"
+- [.github/instructions/dream-state-automation.instructions.md] (Critical, Coordinates, Bidirectional) - "Dream diagnostic analysis provides foundation for conscious enhancement implementation"
+- [.github/prompts/unified-meditation-protocols.prompt.md] (Critical, Implements, Forward) - "Meditation protocols execute actual memory file improvements following dream insights"
+- [.github/instructions/alex-core.instructions.md] (High, Validates, Bidirectional) - "Core architecture demonstrates enhancement effectiveness through quantified metrics"
+- [.github/instructions/bootstrap-learning.instructions.md] (High, Applies, Forward) - "Learning protocols benefit from enhanced trigger patterns and synaptic optimization"
 
 ### **Activation Patterns**
 - **Dream Session Completed** → Execute post-dream enhancement protocols

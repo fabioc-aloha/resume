@@ -42,8 +42,9 @@ A made-up element name using IUPAC systematic naming rules.
 
 ## Current Version Mapping
 
-- **Version 0.9.1** → **NILENNUNIUM** (Previous)
-- **Version 0.9.9** → **NILENNENNIUM** (Current)
+- **Version 1.0.0** → **UNNILNILIUM** (Previous)
+- **Version 2.0.0** → **BINILNILIUM** (Current)
+- **Next Version 2.0.1** → **BINILUNIUM** (Next)
 
 ## Version History
 

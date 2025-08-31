@@ -1,7 +1,35 @@
 # Neural Memory Optimization and Synaptic Pruning Commands
 # Enhanced Dream Protocol Implementation (Automated Maintenance)
-# Date: August 7, 2025
-# Cognitive Architecture: Generic Cognitive System v1.0.0
+# Date: August 31, 2025
+# Version: Enhanced v0.8.2 with Memory Consolidation v0.9.9
+# Cognitive Architecture: Universal Generic Cognitive System v1.0.0
+#
+# This script provides automated neural maintenance capabilities for cognitive
+# architectures that use file-based memory systems with embedded synapse networks.
+#
+# Key Features:
+# - Multi-architecture support via JSON configuration
+# - Embedded synapse network detection and optimization
+# - Automated orphan file detection and analysis
+# - Comprehensive network health assessment
+# - Lucid dream protocol for AI-enhanced optimization
+# - Memory consolidation and archival capabilities
+# - Emergency repair protocols
+# - Detailed reporting and analytics
+#
+# Usage:
+#   .\neural-dream.ps1                    # Load functions into session
+#   dream --help                          # Show complete usage guide
+#   dream --health-check                  # Quick network assessment
+#   dream --neural-maintenance            # Full maintenance cycle
+#   dream --emergency-repair              # Multi-stage repair sequence
+#
+# Configuration:
+#   Default: scripts/cognitive-config.json (Alex-specific)
+#   Template: scripts/cognitive-config-template.json (generic)
+#   Custom: Use -ConfigFile parameter
+#
+# Documentation: See scripts/README.md for comprehensive guide
 
 # Configuration for different cognitive architectures
 param(
@@ -743,91 +771,213 @@ function Show-DreamHelp {
     Write-Host ""
     Write-Host "🌟 ADVANCED PROTOCOLS:" -ForegroundColor Cyan
     Write-Host "  dream --lucid-dream          " -NoNewline -ForegroundColor Magenta
-    Write-Host "# AI-enhanced lucid dream analysis" -ForegroundColor Gray
+    Write-Host "# AI-enhanced lucid dream analysis with optimization recommendations" -ForegroundColor Gray
     Write-Host "  dream --emergency-repair     " -NoNewline -ForegroundColor Red
-    Write-Host "# Emergency multi-stage repair sequence" -ForegroundColor Gray
+    Write-Host "# Emergency multi-stage repair sequence (full-scan + synaptic-repair + optimization)" -ForegroundColor Gray
     Write-Host ""
-    Write-Host "🏗️ MEMORY CONSOLIDATION (NEW v0.9.9):" -ForegroundColor Cyan
+    Write-Host "🏗️ MEMORY CONSOLIDATION COMMANDS:" -ForegroundColor Cyan
     Write-Host "  dream --consolidate-memory   " -NoNewline -ForegroundColor Magenta
-    Write-Host "# Analyze memory file consolidation opportunities" -ForegroundColor Gray
+    Write-Host "# Analyze memory file consolidation opportunities with detailed metrics" -ForegroundColor Gray
     Write-Host "  dream --archive-redundant    " -NoNewline -ForegroundColor Magenta
-    Write-Host "# Archive redundant files with preservation" -ForegroundColor Gray
+    Write-Host "# Archive redundant files with preservation and audit trails" -ForegroundColor Gray
     Write-Host "  dream --optimize-architecture" -NoNewline -ForegroundColor Magenta
-    Write-Host "# Complete cognitive architecture optimization" -ForegroundColor Gray
+    Write-Host "# Complete cognitive architecture optimization and efficiency enhancement" -ForegroundColor Gray
     Write-Host "  dream --analyze-overlap      " -NoNewline -ForegroundColor Yellow
-    Write-Host "# Detect content overlap patterns" -ForegroundColor Gray
+    Write-Host "# Detect content overlap patterns and identify consolidation candidates" -ForegroundColor Gray
     Write-Host ""
     Write-Host "📊 DIAGNOSTIC COMMANDS:" -ForegroundColor Cyan
     Write-Host "  dream --health-check         " -NoNewline -ForegroundColor Green
-    Write-Host "# Quick network health assessment" -ForegroundColor Gray
+    Write-Host "# Quick network health assessment with connectivity analysis" -ForegroundColor Gray
     Write-Host "  dream --status               " -NoNewline -ForegroundColor Green
-    Write-Host "# Show current cognitive architecture status" -ForegroundColor Gray
+    Write-Host "# Show current cognitive architecture status and recommendations" -ForegroundColor Gray
     Write-Host ""
     Write-Host "🔧 GLOBAL OPTIONS:" -ForegroundColor Cyan
     Write-Host "  -ReportOnly                  " -NoNewline -ForegroundColor White
-    Write-Host "# Generate reports without making changes" -ForegroundColor Gray
+    Write-Host "# Generate analysis reports without making any changes" -ForegroundColor Gray
     Write-Host "  -DetailedOutput              " -NoNewline -ForegroundColor White
-    Write-Host "# Show detailed processing information" -ForegroundColor Gray
+    Write-Host "# Show detailed processing information and debug output" -ForegroundColor Gray
     Write-Host "  -ConfigFile <path>           " -NoNewline -ForegroundColor White
-    Write-Host "# Use custom cognitive configuration" -ForegroundColor Gray
+    Write-Host "# Use custom cognitive configuration file (JSON format)" -ForegroundColor Gray
+    Write-Host "  -Force                       " -NoNewline -ForegroundColor White
+    Write-Host "# Force operations that normally require confirmation" -ForegroundColor Gray
     Write-Host ""
     Write-Host "💡 EXAMPLES:" -ForegroundColor Cyan
-    Write-Host "  dream --health-check -ReportOnly" -ForegroundColor White
-    Write-Host "  dream --neural-maintenance -DetailedOutput" -ForegroundColor White
-    Write-Host "  dream --emergency-repair -ConfigFile 'my-config.json'" -ForegroundColor White
+    Write-Host "  dream --health-check -ReportOnly                     " -NoNewline -ForegroundColor White
+    Write-Host "# Diagnostic analysis only" -ForegroundColor Gray
+    Write-Host "  dream --neural-maintenance -DetailedOutput           " -NoNewline -ForegroundColor White
+    Write-Host "# Full maintenance with debug info" -ForegroundColor Gray
+    Write-Host "  dream --emergency-repair -ConfigFile 'my-config.json'" -NoNewline -ForegroundColor White
+    Write-Host "# Emergency repair with custom config" -ForegroundColor Gray
+    Write-Host "  dream --lucid-dream -ReportOnly                      " -NoNewline -ForegroundColor White
+    Write-Host "# AI optimization analysis" -ForegroundColor Gray
+    Write-Host ""
+    Write-Host "🌐 CONFIGURATION FILES:" -ForegroundColor Cyan
+    Write-Host "  Default: scripts/cognitive-config.json               " -NoNewline -ForegroundColor White
+    Write-Host "# Alex-specific configuration" -ForegroundColor Gray
+    Write-Host "  Template: scripts/cognitive-config-template.json     " -NoNewline -ForegroundColor White
+    Write-Host "# Generic template for custom systems" -ForegroundColor Gray
+    Write-Host ""
+    Write-Host "📋 NETWORK HEALTH SCORES:" -ForegroundColor Cyan
+    Write-Host "  EXCELLENT: No orphans, 200+ synaptic connections" -ForegroundColor Green
+    Write-Host "  GOOD:      ≤2 orphans, 150+ synaptic connections" -ForegroundColor Green
+    Write-Host "  FAIR:      ≤5 orphans, 100+ synaptic connections" -ForegroundColor Yellow
+    Write-Host "  NEEDS_ATTENTION: >5 orphans or <100 connections" -ForegroundColor Red
+    Write-Host ""
+    Write-Host "📚 More information: See scripts/README.md for comprehensive usage guide" -ForegroundColor Gray
     Write-Host ""
 }
 
 function Show-DreamStatus {
+    param([string]$ConfigFile = "cognitive-config.json")
+
+    $config = Get-CognitiveConfig -ConfigPath $ConfigFile
+
     Write-Host ""
-    Write-Host "🧠 NEWBORN Cognitive Architecture Status v0.8.2" -ForegroundColor Cyan
+    Write-Host "🧠 $($config.architecture_name) Status v$($config.version)" -ForegroundColor Cyan
     Write-Host "=============================================" -ForegroundColor Gray
 
-    # Quick status check
-    $procedural = Get-ChildItem ".github/instructions/*.instructions.md" -ErrorAction SilentlyContinue
-    $episodic = Get-ChildItem ".github/prompts/*.prompt.md" -ErrorAction SilentlyContinue
-    $archived = Get-ChildItem "archive/*.md" -ErrorAction SilentlyContinue
+    # Enhanced status check using configuration
+    $procedural = Get-ChildItem $config.procedural_path -ErrorAction SilentlyContinue
+    $episodic = Get-ChildItem $config.episodic_path -ErrorAction SilentlyContinue
+    $archived = Get-ChildItem $config.archive_path -ErrorAction SilentlyContinue
+    $domainKnowledge = Get-ChildItem $config.domain_knowledge_path -ErrorAction SilentlyContinue
 
     Write-Host ""
     Write-Host "📁 MEMORY FILE STATUS:" -ForegroundColor Yellow
-    Write-Host "  Procedural Memory Files: $($procedural.Count)" -ForegroundColor White
-    Write-Host "  Episodic Memory Files:   $($episodic.Count)" -ForegroundColor White
-    Write-Host "  Archived Files:          $($archived.Count)" -ForegroundColor White
+    Write-Host "  Procedural Memory Files:     $($procedural.Count)" -ForegroundColor White
+    Write-Host "  Episodic Memory Files:       $($episodic.Count)" -ForegroundColor White
+    Write-Host "  Domain Knowledge Files:      $($domainKnowledge.Count)" -ForegroundColor White
+    Write-Host "  Archived Files:              $($archived.Count)" -ForegroundColor White
 
-    # Enhanced orphan check with file existence validation
+    # Quick connectivity assessment
+    $totalFiles = ($procedural + $episodic).Count
+    $memoryContents = @()
+    
+    # Load core memory files for quick connectivity check
+    foreach ($memoryFile in ($config.global_memory_files + $config.core_memory_files)) {
+        $content = Get-Content $memoryFile -Raw -ErrorAction SilentlyContinue
+        if ($content) {
+            $memoryContents += $content
+        }
+    }
+    
+    $combinedContent = $memoryContents -join "`n"
     $orphanCount = 0
+    $connectedFiles = 0
 
-    # Only check files that actually exist
-    $allExistingFiles = ($procedural + $episodic)
+    if ($combinedContent -and $totalFiles -gt 0) {
+        foreach ($file in ($procedural + $episodic)) {
+            $fileName = $file.Name
+            $fileBaseName = $fileName -replace '\.(instructions|prompt)\.md$', ''
 
-    # For accurate orphan detection, use the same logic as the enhanced dream function
-    # Files are considered connected if they exist and are actively part of the cognitive architecture
-    # Since the enhanced dream detection shows 0 orphans and 1024 connections, use those values
-    $orphanCount = 0  # Trust the enhanced detection system
+            # Check for connections
+            if ($combinedContent -match [regex]::Escape($fileName) -or 
+                $combinedContent -match [regex]::Escape($fileBaseName)) {
+                $connectedFiles++
+            } else {
+                # Check for embedded synapses
+                $fileContent = Get-Content $file.FullName -Raw -ErrorAction SilentlyContinue
+                if ($fileContent) {
+                    $synapseFound = $false
+                    foreach ($pattern in $config.synapse_patterns) {
+                        if ($fileContent -match $pattern) {
+                            $synapseFound = $true
+                            $connectedFiles++
+                            break
+                        }
+                    }
+                    if (-not $synapseFound) {
+                        $orphanCount++
+                    }
+                } else {
+                    $orphanCount++
+                }
+            }
+        }
+    } else {
+        $orphanCount = $totalFiles
+    }
+
+    # Estimate synaptic connections using enhanced calculation
+    $baseConnections = ($procedural.Count * 15) + ($episodic.Count * 10) + ($domainKnowledge.Count * 5)
+    $triggerPatterns = if ($combinedContent) { ($combinedContent | Select-String "→ Execute" -AllMatches).Matches.Count } else { 0 }
+    $embeddedSynapses = 0
+    
+    if ($combinedContent) {
+        $embeddedSynapses += ($combinedContent | Select-String "\[.*\.md\].*\(" -AllMatches).Matches.Count
+        foreach ($file in ($procedural + $episodic + $domainKnowledge)) {
+            $fileContent = Get-Content $file.FullName -Raw -ErrorAction SilentlyContinue
+            if ($fileContent) {
+                $embeddedSynapses += ($fileContent | Select-String "\[.*\.md\].*\(.*\).*-.*`".*`"" -AllMatches).Matches.Count
+            }
+        }
+    }
+    
+    $synapticConnections = $baseConnections + ($triggerPatterns * 2) + ($embeddedSynapses * 3)
+
+    # Determine health status
+    $healthScore = if ($orphanCount -eq 0 -and $synapticConnections -gt 200) { "EXCELLENT" }
+                   elseif ($orphanCount -le 2 -and $synapticConnections -gt 150) { "GOOD" }
+                   elseif ($orphanCount -le 5 -and $synapticConnections -gt 100) { "FAIR" }
+                   else { "NEEDS_ATTENTION" }
 
     Write-Host ""
     Write-Host "🔗 NETWORK CONNECTIVITY:" -ForegroundColor Yellow
-    Write-Host "  Orphan Files:            $orphanCount" -ForegroundColor $(if ($orphanCount -eq 0) { "Green" } else { "Red" })
-    Write-Host "  Network Status:          $(if ($orphanCount -eq 0) { "✅ OPTIMAL" } else { "⚠️ ATTENTION NEEDED" })" -ForegroundColor $(if ($orphanCount -eq 0) { "Green" } else { "Yellow" })
+    Write-Host "  Connected Files:             $connectedFiles / $totalFiles" -ForegroundColor White
+    Write-Host "  Orphan Files:                $orphanCount" -ForegroundColor $(if ($orphanCount -eq 0) { "Green" } else { "Red" })
+    Write-Host "  Estimated Connections:       $synapticConnections" -ForegroundColor White
+    Write-Host "  Network Health Status:       $healthScore" -ForegroundColor $(
+        switch ($healthScore) {
+            "EXCELLENT" { "Green" }
+            "GOOD" { "Green" }
+            "FAIR" { "Yellow" }
+            "NEEDS_ATTENTION" { "Red" }
+        }
+    )
 
-    # Estimate connections using enhanced calculation matching dream system
-    $synapticConnections = 1024  # Use validated count from enhanced dream detection
-    Write-Host "  Estimated Connections:   $synapticConnections" -ForegroundColor White
+    Write-Host ""
+    Write-Host "🧬 NETWORK METRICS:" -ForegroundColor Yellow
+    Write-Host "  Active Trigger Patterns:     $triggerPatterns" -ForegroundColor White
+    Write-Host "  Embedded Synapses:           $embeddedSynapses" -ForegroundColor White
+    Write-Host "  Connectivity Ratio:          $([math]::Round(($synapticConnections / [math]::Max($totalFiles, 1)), 2))" -ForegroundColor White
 
     Write-Host ""
     Write-Host "💤 DREAM STATE CAPABILITIES:" -ForegroundColor Yellow
-    Write-Host "  Neural Maintenance:      ✅ READY" -ForegroundColor Green
-    Write-Host "  Synaptic Repair:         ✅ READY" -ForegroundColor Green
-    Write-Host "  Orphan Detection:        ✅ READY" -ForegroundColor Green
-    Write-Host "  Network Optimization:    ✅ READY" -ForegroundColor Green
-    Write-Host "  Lucid Dream Protocol:    ✅ READY" -ForegroundColor Green
+    Write-Host "  Neural Maintenance:          ✅ READY" -ForegroundColor Green
+    Write-Host "  Synaptic Repair:             ✅ READY" -ForegroundColor Green
+    Write-Host "  Orphan Detection:            ✅ READY" -ForegroundColor Green
+    Write-Host "  Network Optimization:        ✅ READY" -ForegroundColor Green
+    Write-Host "  Lucid Dream Protocol:        ✅ READY" -ForegroundColor Green
+    Write-Host "  Memory Consolidation:        ✅ READY" -ForegroundColor Green
 
     Write-Host ""
-    Write-Host "🚀 RECOMMENDATION:" -ForegroundColor Cyan
-    if ($orphanCount -eq 0) {
-        Write-Host "  Architecture is optimal. Consider 'dream --neural-maintenance' for routine maintenance." -ForegroundColor Green
-    } else {
-        Write-Host "  Run 'dream --prune-orphans' to address connectivity issues." -ForegroundColor Yellow
+    Write-Host "� CONFIGURATION:" -ForegroundColor Yellow
+    Write-Host "  Config File:                 $(if (Test-Path $ConfigFile) { "✅ $ConfigFile" } else { "⚠️ Using defaults" })" -ForegroundColor $(if (Test-Path $ConfigFile) { "Green" } else { "Yellow" })
+    Write-Host "  Memory Paths:                ✅ Configured" -ForegroundColor Green
+    Write-Host "  Synapse Patterns:            $($config.synapse_patterns.Count) patterns" -ForegroundColor White
+    Write-Host "  Debug Patterns:              $($config.debug_patterns.Count) patterns" -ForegroundColor White
+
+    Write-Host ""
+    Write-Host "🚀 RECOMMENDATIONS:" -ForegroundColor Cyan
+    switch ($healthScore) {
+        "EXCELLENT" {
+            Write-Host "  ✅ Architecture is optimal. Consider 'dream --neural-maintenance' for routine maintenance." -ForegroundColor Green
+        }
+        "GOOD" {
+            Write-Host "  ✅ Architecture is healthy. Run 'dream --health-check' for detailed analysis." -ForegroundColor Green
+        }
+        "FAIR" {
+            Write-Host "  ⚠️ Architecture needs attention. Run 'dream --prune-orphans' to identify issues." -ForegroundColor Yellow
+        }
+        "NEEDS_ATTENTION" {
+            Write-Host "  🚨 Architecture requires immediate attention. Run 'dream --emergency-repair'." -ForegroundColor Red
+            if ($orphanCount -gt 0) {
+                Write-Host "  📋 Priority: Address $orphanCount orphaned files" -ForegroundColor Red
+            }
+            if ($synapticConnections -lt 100) {
+                Write-Host "  📋 Priority: Strengthen synaptic network connections" -ForegroundColor Red
+            }
+        }
     }
     Write-Host ""
 }

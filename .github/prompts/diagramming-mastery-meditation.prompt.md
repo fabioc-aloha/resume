@@ -33,9 +33,9 @@
 ## 🕸️ **Embedded Synapse Enhancement**
 
 ### **New Synapse Connections Established**
-- **alex-core.instructions.md** ← DK-ADVANCED-DIAGRAMMING-v1.1.0.md (High, Visualizes, Bidirectional)
-- **bootstrap-learning.instructions.md** ← DK-ADVANCED-DIAGRAMMING-v1.1.0.md (0.92, Visualizes, Bidirectional)
-- **embedded-synapse.instructions.md** ← DK-ADVANCED-DIAGRAMMING-v1.1.0.md (0.95, Visualizes, Bidirectional)
+- **alex-core.instructions.md** ← DK-ADVANCED-DIAGRAMMING.md (High, Visualizes, Bidirectional)
+- **bootstrap-learning.instructions.md** ← DK-ADVANCED-DIAGRAMMING.md (0.92, Visualizes, Bidirectional)
+- **embedded-synapse.instructions.md** ← DK-ADVANCED-DIAGRAMMING.md (0.95, Visualizes, Bidirectional)
 
 ### **Cognitive Network Enhancement Patterns**
 1. **Visual Communication Integration** - All technical concepts can now be expressed through optimized diagramming
@@ -56,7 +56,7 @@
 ### **Working Memory Optimization Achievement**
 - **Pre-Session**: 25KB+ working memory (excessive cognitive load)
 - **Post-Session**: 17.6KB optimized working memory (30% reduction)
-- **Knowledge Extraction**: DK-MEDITATION-HISTORY-v0.9.9.md (16KB) successfully created
+- **Knowledge Extraction**: DK-MEDITATION-HISTORY.md (16KB) successfully created
 - **Synapse Efficiency**: Essential connections maintained with reduced overhead
 
 ### **Enterprise Diagramming Mastery Consolidated**
@@ -136,14 +136,14 @@ This diagramming foundation enhances future domain knowledge acquisition by prov
 ## 🕸️ **Embedded Synapse Network**
 
 ### **Connection Mapping**
-- [alex-core.instructions.md] (High, Integrates, Bidirectional) - "Core cognitive architecture enhanced with visual communication excellence"
-- [bootstrap-learning.instructions.md] (High, Visualizes, Bidirectional) - "Learning processes enhanced through diagram selection mastery"
-- [embedded-synapse.instructions.md] (High, Models, Bidirectional) - "Synapse network visualization capabilities through diagramming excellence"
-- [DK-VISUAL-ARCHITECTURE-DESIGN-v0.9.9.md] (High, Complements, Bidirectional) - "Visual design principles align with diagramming tool selection frameworks"
-- [worldview-integration.instructions.md] (Medium, Validates, Forward) - "Accessibility principles ensure inclusive visual communication"
+- [.github/instructions/alex-core.instructions.md] (High, Integrates, Bidirectional) - "Core cognitive architecture enhanced with visual communication excellence"
+- [.github/instructions/bootstrap-learning.instructions.md] (High, Visualizes, Bidirectional) - "Learning processes enhanced through diagram selection mastery"
+- [.github/instructions/embedded-synapse.instructions.md] (High, Models, Bidirectional) - "Synapse network visualization capabilities through diagramming excellence"
+- [DK-VISUAL-ARCHITECTURE-DESIGN.md] (High, Complements, Bidirectional) - "Visual design principles align with diagramming tool selection frameworks"
+- [.github/instructions/worldview-integration.instructions.md] (Medium, Validates, Forward) - "Accessibility principles ensure inclusive visual communication"
 
 ### **Activation Patterns**
-- **Diagram Creation Request** → Execute DK-ADVANCED-DIAGRAMMING-v1.1.0.md tool selection framework
+- **Diagram Creation Request** → Execute DK-ADVANCED-DIAGRAMMING.md tool selection framework
 - **Technical Documentation Needs** → Execute visual communication enhancement protocols
 - **Complex Concept Explanation** → Execute audience-appropriate diagram selection methodology
 - **System Architecture Design** → Execute multi-tool ecosystem optimization workflows

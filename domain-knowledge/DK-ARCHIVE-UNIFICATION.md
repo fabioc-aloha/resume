@@ -1,7 +1,6 @@
 # Archive Unification Update - August 8, 2025
 
 **Update Type**: Synaptic Pathway Repair and Archive Structure Unification
-**Alex Version**: 0.9.9 NILENNENNIUM
 **Impact**: Infrastructure Optimization
 
 ## 🔧 **Changes Made**
@@ -19,7 +18,7 @@
 
 #### **Documentation**
 - `scripts/README.md`: Added Archive Management section and updated configuration examples
-- `domain-knowledge/DK-CONFIGURATION-EXCELLENCE-v0.9.9.md`: Updated archive path reference
+- `domain-knowledge/DK-CONFIGURATION-EXCELLENCE.md`: Updated archive path reference
 
 #### **Memory Files**
 - `.github/instructions/dream-state-automation.instructions.md`: Updated archive system integration notes

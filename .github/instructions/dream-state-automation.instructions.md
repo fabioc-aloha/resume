@@ -200,7 +200,7 @@ optimize-synapses --connection-analysis # Connection pattern analysis
 
 ### **Embedded Synapse Network Enhancement**
 - **Core architecture integration** - [alex-core.instructions.md] (High, Foundation, Bidirectional) - "Meta-cognitive awareness enhanced through robust unconscious infrastructure - STRENGTHENED via v0.8.2 technical excellence"
-- **Technical achievement documentation** - [DK-DREAM-AUTOMATION-v0.8.2.md] (High, Mastery Record, Bidirectional) - "Comprehensive dream automation enhancement methodology - CONSOLIDATED through meditation analysis"
+- **Technical achievement documentation** - [DK-DREAM-PROTOCOL-VALIDATION.md] (High, Mastery Record, Bidirectional) - "Comprehensive dream automation enhancement methodology - CONSOLIDATED through meditation analysis"
 
 #### **Global Command Options**
 ```bash

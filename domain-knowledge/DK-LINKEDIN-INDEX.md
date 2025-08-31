@@ -62,8 +62,8 @@ The LinkedIn modules are interconnected through embedded synapses with strength 
 
 ## 🕸️ Embedded Synapses
 
-- DK-AI-LEADERSHIP-RESUMES-v1.0.0.md (0.94, integrates, bidirectional) - "LinkedIn expertise integrates with AI leadership resume development"
-- DK-ADVANCED-DIAGRAMMING-v1.1.0.md (0.87, visualizes, forward) - "Diagramming excellence visualizes LinkedIn strategy frameworks"
+- DK-AI-LEADERSHIP-RESUMES.md (0.94, integrates, bidirectional) - "LinkedIn expertise integrates with AI leadership resume development"
+- DK-ADVANCED-DIAGRAMMING.md (0.87, visualizes, forward) - "Diagramming excellence visualizes LinkedIn strategy frameworks"
 - alex-core.instructions.md (0.96, monitors, bidirectional) - "Meta-cognitive awareness monitors LinkedIn strategy effectiveness"
 
 ---

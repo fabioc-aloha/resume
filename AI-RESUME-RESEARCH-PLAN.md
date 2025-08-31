@@ -2,7 +2,7 @@
 
 **Research Objective**: Become an expert in building resumes for leaders in the artificial intelligence market
 
-**Target Outcome**: Comprehensive domain knowledge file (DK-AI-LEADERSHIP-RESUMES-v1.0.0.md) with actionable frameworks
+**Target Outcome**: Comprehensive domain knowledge file (DK-AI-LEADERSHIP-RESUMES.md) with actionable frameworks
 
 **Research Date**: August 30, 2025
 
@@ -408,7 +408,7 @@
 4. **Best Practice Framework Development**: Evidence-based resume construction principles
 
 ### Phase 2: Knowledge Consolidation
-1. **Create comprehensive domain knowledge file**: DK-AI-LEADERSHIP-RESUMES-v1.0.0.md
+1. **Create comprehensive domain knowledge file**: DK-AI-LEADERSHIP-RESUMES.md
 2. **Develop practical frameworks**: Templates, checklists, and optimization guides
 3. **Integration with existing expertise**: Connect with business analytics and Microsoft ecosystem knowledge
 4. **Validation against real-world examples**: Test frameworks against known successful resumes
@@ -458,7 +458,7 @@
 1. **Review and Approve Plan**: Confirm research scope and methodology alignment with objectives
 2. **Execute Research Phase**: Systematic investigation across all identified source categories
 3. **Synthesis and Analysis**: Consolidate findings into actionable frameworks
-4. **Domain Knowledge Creation**: Develop comprehensive DK-AI-LEADERSHIP-RESUMES-v1.0.0.md file
+4. **Domain Knowledge Creation**: Develop comprehensive DK-AI-LEADERSHIP-RESUMES.md file
 5. **Practical Application**: Apply insights to real-world resume optimization scenarios
 
 ---

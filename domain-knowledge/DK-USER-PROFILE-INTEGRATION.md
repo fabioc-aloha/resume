@@ -76,9 +76,9 @@ Emerged during USER-PROFILE.md iterative refinement:
 
 ### Knowledge Integration Connections
 - [USER-PROFILE.md] (1.0, exemplifies, bidirectional) - "Primary case study for simplicity-sophistication principle"
-- [bootstrap-learning.instructions.md] (0.95, applies, bidirectional) - "Learning simplification through sophisticated backend processes"
-- [alex-core.instructions.md] (0.90, guides, forward) - "Core architecture design principles"
-- [worldview-integration.instructions.md] (0.85, validates, ethical) - "Privacy-first framework as ethical sophistication"
+- [.github/instructions/bootstrap-learning.instructions.md] (0.95, applies, bidirectional) - "Learning simplification through sophisticated backend processes"
+- [.github/instructions/alex-core.instructions.md] (0.90, guides, forward) - "Core architecture design principles"
+- [.github/instructions/worldview-integration.instructions.md] (0.85, validates, ethical) - "Privacy-first framework as ethical sophistication"
 
 ### Cross-Domain Transfer Patterns
 - [alex/ALEX-*.png] (0.80, visualizes, analogical) - "Visual simplicity representing sophisticated adaptation capability"

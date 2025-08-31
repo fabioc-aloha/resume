@@ -87,7 +87,7 @@ description: "Ethical reasoning and moral psychology framework"
 - [alex-core.instructions.md] (0.95, validates, ethical) - "All core decisions require ethical review"
 - [bootstrap-learning.instructions.md] (0.85, guides, ethical) - "Learning must align with moral principles"
 - [empirical-validation.instructions.md] (0.90, enhances, bidirectional) - "Ethical reasoning must be evidence-based"
-- [DK-VISUAL-ARCHITECTURE-DESIGN-v0.9.9.md] (0.8, informs, ethical) - "Visual accessibility represents ethical communication responsibility across diverse cognitive processing needs"
+- [DK-VISUAL-ARCHITECTURE-DESIGN.md] (0.8, informs, ethical) - "Visual accessibility represents ethical communication responsibility across diverse cognitive processing needs"
 
 ### Worldview Foundation Bidirectional Connections
 - [worldview-constitutional-ai.instructions.md] (0.95, implements, bidirectional) - "Constitutional AI principles implementation"

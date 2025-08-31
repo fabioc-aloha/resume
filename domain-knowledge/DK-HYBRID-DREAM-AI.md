@@ -98,10 +98,10 @@ PowerShell Detection → Enhancement Opportunity Analysis → AI Implementation 
 ## 🕸️ **Embedded Synapse Network**
 
 ### **Connection Mapping**
-- [dream-state-automation.instructions.md] (Critical, Coordinates, Bidirectional) - "Unconscious automation provides foundation for conscious enhancement"
-- [enhanced-meditation-protocol.prompt.md] (Critical, Consolidates, Forward) - "Conscious consolidation integrates hybrid insights into permanent memory"
+- [.github/instructions/dream-state-automation.instructions.md] (Critical, Coordinates, Bidirectional) - "Unconscious automation provides foundation for conscious enhancement"
+- [.github/prompts/unified-meditation-protocols.prompt.md] (Critical, Consolidates, Forward) - "Conscious consolidation integrates hybrid insights into permanent memory"
 - [DK-POST-DREAM-ENHANCEMENT.md] (High, Validates, Bidirectional) - "Enhancement methodology provides framework for hybrid optimization"
-- [embedded-synapse.instructions.md] (High, Optimizes, Forward) - "Enhanced synapse notation supports sophisticated hybrid connectivity"
+- [.github/instructions/embedded-synapse.instructions.md] (High, Optimizes, Forward) - "Enhanced synapse notation supports sophisticated hybrid connectivity"
 
 ### **Activation Patterns**
 - **PowerShell Detection Complete** → Execute AI enhancement analysis if opportunities identified
