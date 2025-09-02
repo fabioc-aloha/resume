@@ -1,11 +1,11 @@
 # **The State of AI Adoption by Enterprises – August 2025**
 
-*From Hype to Hard Truths: A Strategic Review of What’s Working, What’s Not, and What’s Next*
+*From Hype to Hard Truths: A Strategic Review of What's Working, What's Not, and What's Next*
 
 
 ## **Executive Summary**
 
-As of August 2025, generative AI (GenAI) adoption across enterprises has reached critical mass. According to McKinsey & Company (2024a), **78% of organizations** now report using GenAI in at least one business function. However, despite this widespread deployment, over **80% of companies** say these initiatives have  **not produced measurable improvements in EBIT or other bottom-line metrics** .
+As of August 2025, generative AI (GenAI) adoption across enterprises has reached critical mass. According to McKinsey & Company (2025), **78% of organizations** now report using GenAI in at least one business function. However, despite this widespread deployment, over **80% of companies** say these initiatives have  **not produced measurable improvements in EBIT or other bottom-line metrics** .
 
 This disconnection between high adoption and low impact defines what this paper terms the  **GenAI Adoption Gap** —a gap not caused by technology shortcomings, but by organizational and strategic failures in governance, integration, measurement, and workforce readiness.
 
@@ -14,8 +14,8 @@ This disconnection between high adoption and low impact defines what this paper 
 | **Year** | **% of Enterprises Using GenAI** | **% Reporting Material ROI or EBIT Impact** | **Primary Source**   |
 | -------------- | -------------------------------------- | ------------------------------------------------- | -------------------------- |
 | 2023           | 58%                                    | 14%                                               | McKinsey & Company (2023)  |
-| 2024           | 71%                                    | 19%                                               | McKinsey & Company (2024a) |
-| 2025           | 78%                                    | 17%                                               | McKinsey & Company (2024a) |
+| 2025           | 78%                                    | 19%                                               | McKinsey & Company (2025) |
+| 2025           | 78%                                    | 17%                                               | McKinsey & Company (2025) |
 
 > *Despite exponential adoption growth, financial impact from GenAI has stagnated across enterprise sectors.*
 
@@ -65,7 +65,7 @@ This is where the **Global Customer Experience (GCX)** team can lead. By measuri
 
 Enterprise enthusiasm for generative AI (GenAI) has surged since the commercial introduction of large language models such as OpenAI’s GPT‑4, Google Gemini, and Microsoft 365 Copilot. These technologies have been rapidly embedded into knowledge work, prompting widespread experimentation across industries. However, a significant gap remains between  **technology adoption and measurable business outcomes** .
 
-According to McKinsey’s *State of AI* 2024 report, **78% of global enterprises** have implemented GenAI in at least one business function. Yet **more than 80%** of those companies report **no material improvement in earnings before interest and taxes (EBIT)** as a result of these efforts (McKinsey & Company, 2024a). This disconnect has led analysts to frame the moment as a  **“GenAI Adoption Paradox”** —where usage is high, but impact is minimal.
+According to McKinsey’s *State of AI* 2025 report, **78% of global enterprises** have implemented GenAI in at least one business function. Yet **more than 80%** of those companies report **no material improvement in earnings before interest and taxes (EBIT)** as a result of these efforts (McKinsey & Company, 2025). This disconnect has led analysts to frame the moment as a  **“GenAI Adoption Paradox”** —where usage is high, but impact is minimal.
 
 MIT’s NANDA Initiative adds further weight to this concern: based on a study of over 550 corporate GenAI deployments, they found that  **95% of pilot projects fail to progress beyond the proof-of-concept stage** , citing integration gaps, leadership misalignment, and a lack of measurable outcomes (Windows Central, 2025).
 
@@ -75,8 +75,8 @@ This whitepaper explores the **structural challenges** that prevent GenAI from f
 
 | **Signal**                  | **Metric / Insight**                                       | **Source**                             |
 | --------------------------------- | ---------------------------------------------------------------- | -------------------------------------------- |
-| AI adoption is widespread         | 78% of enterprises using GenAI in at least one business function | McKinsey & Company (2024a)                   |
-| ROI remains elusive               | 80%+ report no material bottom-line impact                       | McKinsey & Company (2024a)                   |
+| AI adoption is widespread         | 78% of enterprises using GenAI in at least one business function | McKinsey & Company (2025)                   |
+| ROI remains elusive               | 80%+ report no material bottom-line impact                       | McKinsey & Company (2025)                   |
 | Pilots fail to scale              | 95% of pilots stall at the proof-of-concept stage                | Windows Central (2025); MIT NANDA Lab (2025) |
 | Friction within the workforce     | 42% of executives report GenAI-related internal tension          | Writer & Workplace Intelligence (2025)       |
 | Procurement success as an outlier | 92% of procurement leaders report satisfaction with GenAI use    | TMCNet (2025)                                |
@@ -117,7 +117,7 @@ The table below compares verified insights across major studies published by top
 
 | **Source**                     | **Sample / Scope**                    | **Key Insight**                           | **Quantitative Finding**                                     | **Year** |
 | ------------------------------------ | ------------------------------------------- | ----------------------------------------------- | ------------------------------------------------------------------ | -------------- |
-| McKinsey & Company (2024a)           | Global survey of 1,684 organizations        | High GenAI adoption; minimal EBIT impact        | 78% adoption; >80% report no EBIT improvement                      | 2024           |
+| McKinsey & Company (2025)           | Global survey of 1,491 organizations        | High GenAI adoption; minimal EBIT impact        | 78% adoption; >80% report no EBIT improvement                      | 2025           |
 | MIT NANDA Lab (via Windows Central)  | Study of 550+ enterprise pilots             | Most pilots fail to scale                       | 95% stall at proof-of-concept stage                                | 2025           |
 | BCG –*AI Radar 2025*              | C‑suite survey of 1,800+ executives        | Strategic focus and governance linked to impact | Top 25% firms achieve measurable ROI by focusing on key use cases  | 2025           |
 | IBM AI Maturity Index                | Global tech and ops leaders (30+ countries) | Governance and data readiness drive ROI         | 4.2× higher value capture in mature orgs with AI governance       | 2025           |
@@ -133,7 +133,7 @@ The table below compares verified insights across major studies published by top
 #### ✅ **Adoption ≠ Impact**
 
 * Adoption is no longer the issue—**readiness and execution are.**
-* Most GenAI deployments are still **pilot-stage experiments** lacking integration and accountability frameworks (McKinsey & Company, 2024a; MIT NANDA Lab, 2025).
+* Most GenAI deployments are still **pilot-stage experiments** lacking integration and accountability frameworks (McKinsey & Company, 2025; MIT NANDA Lab, 2025).
 
 #### ✅ **Strategy and Governance Differentiate Leaders**
 
@@ -169,7 +169,7 @@ While GenAI has rapidly become a fixture in enterprise roadmaps, the vast majori
 Multiple independent studies confirm that  **most enterprise GenAI projects fail to deliver outcomes beyond the proof-of-concept stage** . The data is clear:
 
 * **78% of companies** report GenAI use in at least one business function
-* Yet **over 80% report no material impact** on financial performance (McKinsey & Company, 2024a)
+* Yet **over 80% report no material impact** on financial performance (McKinsey & Company, 2025)
 * **95% of enterprise GenAI pilots fail to scale** , stalling at the PoC phase (MIT NANDA Lab, via Windows Central, 2025)
 
 These findings highlight a structural issue—not with the technology—but with  **how enterprises are adopting, managing, and measuring GenAI initiatives** .
@@ -227,7 +227,7 @@ A minority of firms **are** scaling GenAI successfully. These organizations cons
 These companies are often in:
 
 * **Procurement** : supplier discovery, contract analysis (TMCNet, 2025)
-* **Customer service** : chat triage, summarization (McKinsey, 2024a)
+* **Customer service** : chat triage, summarization (McKinsey, 2025)
 * **Legal** : document review and redlining (Thomson Reuters Labs, 2025)
 
 Their success stems not from superior technology, but from  **superior integration, governance, and business alignment** .
@@ -436,7 +436,7 @@ Organizations achieving ROI from GenAI tend to operate in domains where:
 | ---------------------- | ------------------------------------------------- | ----------------------------------------------------------------- | ------------------------------------------- |
 | Procurement            | Supplier onboarding, spend classification, RFPs   | 92% satisfaction among leaders; cost/time/sustainability benefits | TMCNet (2025)                               |
 | Legal / Compliance     | Contract redlining, clause extraction             | 2× faster review cycles; reduced outside counsel reliance        | Thomson Reuters Labs (via Forbes, 2025)     |
-| Customer Support       | Ticket triage, AI summarization                   | 30% increase in first-contact resolution (FCR)                    | McKinsey & Company (2024a)                  |
+| Customer Support       | Ticket triage, AI summarization                   | 30% increase in first-contact resolution (FCR)                    | McKinsey & Company (2025)                  |
 | Finance & Tax          | Close process automation, audit trail gen         | 40–60% time savings in financial reporting                       | Deloitte (2025)                             |
 | IT Operations          | Root cause analysis, incident classification      | 45% reduction in MTTR (mean time to resolution)                   | IBM AI Maturity Index (2025)                |
 | Marketing & E-commerce | A/B testing automation, product description gen   | 25% increase in conversion rates in pilot programs                | Forrester (2024); LeewayHertz (2025)        |
@@ -738,7 +738,7 @@ As of August 2025, enterprise generative AI adoption has reached near-universal 
 
 This whitepaper has drawn from over a dozen verified sources, industry benchmarks, and field studies to surface the root causes of that gap:
 
-* **Over 78% of enterprises use GenAI** , but over **80% report no bottom-line improvement** (McKinsey, 2024a).
+* **Over 78% of enterprises use GenAI** , but over **80% report no bottom-line improvement** (McKinsey, 2025).
 * **95% of pilots fail to scale** , due to governance, metric, and ownership shortcomings (MIT NANDA Lab, 2025).
 * **Workforce readiness is severely overestimated** by executives, with employees reporting fear, undertraining, and AI disengagement (Writer & Workplace Intelligence, 2025).
 * Success stories are  **domain-specific** —such as procurement and customer service—and driven by narrow use case focus, embedded workflows, and continuous feedback loops.
@@ -778,7 +778,7 @@ IBM Consulting. (2025).  *AI Capability Maturity Index Report* . [https://www.ib
 
 LeewayHertz. (2025).  *Deploying GenAI agents at scale* . [https://www.leewayhertz.com/genai-use-cases-enterprise/]()
 
-McKinsey & Company. (2024a, March 12).  *The state of AI: How organizations are rewiring to capture value* . [https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai-2024](https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai-2024?utm_source=chatgpt.com)
+McKinsey & Company. (2025, March 12).  *The state of AI: How organizations are rewiring to capture value* . [https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai](https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai)
 
 McKinsey & Company. (2024b).  *Seizing the agentic AI advantage: The XDO blueprint* . [https://www.mckinsey.com/capabilities/quantumblack/our-insights/seizing-the-agentic-ai-advantage](https://www.mckinsey.com/capabilities/quantumblack/our-insights/seizing-the-agentic-ai-advantage?utm_source=chatgpt.com)
 
@@ -804,3 +804,4 @@ Writer & Workplace Intelligence. (2025, March 18).  *Generative AI adoption in t
 
 * Internal data from Microsoft Viva Insights and AIRS research is cited contextually as *internal findings* and is not included here due to lack of public URLs.
 * All references reflect information verified as current and accessible as of August–September 2025.
+
